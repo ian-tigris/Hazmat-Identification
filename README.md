@@ -31,3 +31,8 @@
    SDS_Recommended, Human_Review_Required, Confidence_Level, and Research_Notes. Export the final analyzed results as an XLSX file
    preferred or CSV acceptable, ensuring every original row is preserved and every analyzed product receives a corresponding hazmat
    assessment suitable for shipping operations using UPS, FedEx, USPS, LTL freight, air freight, and warehouse storage environments.
+
+9. Once you have those items, confirm that they are hazmat.
+10. Once confirmed, upload them to the master hazmat list in the Ian folder in nas.
+11. Mark the items as do not order and the reason being Hazmat.
+12. Upload into netsuite.
